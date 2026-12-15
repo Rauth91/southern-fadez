@@ -35,7 +35,7 @@ The client-supplied lockup remains the exact traced vector with its original bla
 
 ## Imagery
 
-The confirmed crew roster uses client-supplied portraits of Keenan Louviere, Logan Eubanks, Jaden Guitreau, and Chaz Boudreaux. These portraits remain the truthful center of the booking flow. Because the first round of client-supplied room photographs was portrait-oriented, blown out, and difficult to crop without distortion, three temporary AI-assisted room photographs based on the real green walls, bronze ceiling, mirrors, chairs, and wash stations are in use until better room photography arrives. No synthetic people are used.
+The confirmed crew roster uses client-supplied portraits of Keenan Louviere, Logan Eubanks, Jaden Guitreau, and Chaz Boudreaux. These portraits remain the truthful center of the booking flow. The pricing section now uses the owner-supplied Southern Fadez neon and product-shelf photograph. Temporary AI-assisted wide interiors based on the real green walls, bronze ceiling, mirrors, and chairs remain only where a usable wide room photograph has not yet arrived. No synthetic people are used.
 
 ## Interaction rule
 

@@ -621,7 +621,7 @@
   .story-craft-visual {
     position: relative;
     min-height: 0;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 4 / 3;
     margin: 0;
     overflow: clip;
     border: 1px solid var(--color-gold-deep);
@@ -1144,8 +1144,9 @@
     }
 
     .story-craft-visual {
-      min-height: 36rem;
-      aspect-ratio: auto;
+      min-height: 0;
+      align-self: center;
+      aspect-ratio: 4 / 3;
     }
 
     .story-craft h2 {

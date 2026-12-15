@@ -56,13 +56,13 @@ export function HomeDirectory() {
 
           <figure className="story-craft-visual story-fade">
             <Image
-              src="/images/shop-wash-clean.jpg"
-              alt="The wash stations inside Southern Fadez"
+              src="/images/shop-neon-sign.jpg"
+              alt="The glowing Southern Fadez sign above the shop product shelf"
               fill
               className="story-craft-image object-cover"
               sizes="(min-width: 1024px) 46vw, calc(100vw - 2.5rem)"
             />
-            <figcaption>Between cuts, the room resets.</figcaption>
+            <figcaption>Southern Fadez, lit in gold.</figcaption>
           </figure>
         </div>
       </section>
