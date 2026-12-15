@@ -4,7 +4,7 @@ Selected from the client concept (2026-09-02). Restored after a Line-Up pass.
 
 ## Positioning
 
-A Gonzales barbershop that sells the chair. **Good cuts. Good company.** Established 2016. Founder Chaz (Darth Fadez). Crew: Chaz, Keenan, Logan, and Jaden.
+A Gonzales barbershop that sells the chair. **Good cuts. Good company.** Established 2016. Founder Chaz (Darth Fader). Crew: Chaz, Keenan, Logan, and Jaden.
 
 ## Audience
 
@@ -24,7 +24,7 @@ Cinematic shop photography × editorial type. Dark forest interiors against ivor
 
 ## Signature
 
-The gold Z in Fadez. Script only for *Darth Fadez*. Forest / ivory split like a dark shop wall against a towel.
+The gold Z in Fadez. Script only for *Darth Fader*. Forest / ivory split like a dark shop wall against a towel.
 
 ## Not
 

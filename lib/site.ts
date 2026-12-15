@@ -109,6 +109,21 @@ export type Barber = {
 
 export const barbers: Barber[] = [
   {
+    slug: "chaz",
+    name: "Chaz Boudreaux",
+    role: "Founder / Barber",
+    aka: "Darth Fader",
+    short: "Fix what isn’t working. Find the look you’ve been after.",
+    story:
+      "Chaz opened Southern Fadez in 2016. Clients call him Darth Fader. He built the shop for people who want more from the chair: a real fix for the haircut problems that keep following them, or a new look and experience they have been searching for.",
+    image: "/images/barber-chaz-boudreaux-v2.jpg",
+    imageAlt: "Chaz Boudreaux inside Southern Fadez",
+    specialties: ["Skin fades", "Line ups", "Consistency"],
+    services: [],
+    bookingProvider: "theCut",
+    theCutUrl: "https://search.thecut.co/barbers/SouthernFadez",
+  },
+  {
     slug: "keenan-louviere",
     name: "Keenan Louviere",
     role: "Barber",
@@ -174,21 +189,6 @@ export const barbers: Barber[] = [
     services: [],
     bookingProvider: null,
     theCutUrl: null,
-  },
-  {
-    slug: "chaz",
-    name: "Chaz Boudreaux",
-    role: "Founder / Barber",
-    aka: "Darth Fadez",
-    short: "Still in the chair. The fade has to hold outside.",
-    story:
-      "Chaz opened Southern Fadez in 2016. Clients call him Darth Fadez. He still takes his own books. The lineup has to sit when you walk into the sun, not just under the shop lamps.",
-    image: "/images/barber-chaz-boudreaux-v2.jpg",
-    imageAlt: "Chaz Boudreaux inside Southern Fadez",
-    specialties: ["Skin fades", "Line ups", "Consistency"],
-    services: [],
-    bookingProvider: "theCut",
-    theCutUrl: "https://search.thecut.co/barbers/SouthernFadez",
   },
 ];
 
